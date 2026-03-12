@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ce18659b-9f60-46a0-9926-272535b3d49c" name="更改" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="D:\apache-maven-3.9.9" />
+        <option name="localRepository" value="D:\apache-maven-3.9.9" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+        <option name="userSettingsFile" value="D:\apache-maven-3.9.9\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="2ydARu3rvFhgUH5bN5pBOF3NVI1" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;JUnit.ApplicationTests.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.BasePrefixTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.DashboardControllerTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.DashboardIntegrationTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.DashboardIntegrationTest.testAccessDashboardAfterLogin.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.DateUtilTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.DeliveryControllerTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.DeliveryControllerTest.testGetExpress100.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.DeliveryControllerTest.testSearchPost.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ExcelUtilTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HttpRequestTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ItemCategoryControllerTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ItemCategoryMapperTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ItemControllerTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ItemControllerTest.testItemEditPost_ShouldInsertNewItem.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ItemIntegrationTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MongoUtilTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.OrderControllerTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.OrderControllerTest.testRefundManage_ReturnsRefundOrderList.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.OrderIntegrationTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PageUtilTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ReItemControllerTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RedisServiceTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RedisServiceTest.testIncrAndDecr.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RunnableThreadWebCountTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RunnableThreadWebCountTest.testAddCount.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ShippingControllerTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.StockManageTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.TimersTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserControllerIntegrationTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserControllerIntegrationTest.testLoginUser_Success.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserControllerTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserControllerTest.testRegisterPost_UserAlreadyExists.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserManagementIntegrationTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserManagementIntegrationTest.testRestTemplateInjected.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.WebLogAspectTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.jesper中的aspect.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.jesper中的asprct.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.jesper中的controller.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.jesper中的fiter.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.jesper中的jesper.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.jesper中的mapper.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.jesper中的redis.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.jesper中的util.executor&quot;: &quot;Run&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelOrder2&quot;: &quot;2&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth2&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;Spring Boot.Application.executor&quot;: &quot;Run&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/springboot-manag&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;项目&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15039062&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\springboot-manage-master\src\test\resources\static\img" />
+      <recent name="E:\springboot-manage-master\src\main\java\com\jesper\controller" />
+      <recent name="E:\springboot-manage-master\src\test\java\com\jesper\util" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.Application">
+    <configuration name="DashboardIntegrationTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="jesper" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.jesper.intergration.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.jesper.intergration" />
+      <option name="MAIN_CLASS_NAME" value="com.jesper.intergration.DashboardIntegrationTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ItemIntegrationTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="jesper" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.jesper.intergration.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.jesper.intergration" />
+      <option name="MAIN_CLASS_NAME" value="com.jesper.intergration.ItemIntegrationTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OrderIntegrationTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="jesper" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.jesper.intergration.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.jesper.intergration" />
+      <option name="MAIN_CLASS_NAME" value="com.jesper.intergration.OrderIntegrationTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UserControllerIntegrationTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="jesper" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.jesper.intergration.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.jesper.intergration" />
+      <option name="MAIN_CLASS_NAME" value="com.jesper.intergration.UserControllerIntegrationTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="jesper中的util" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="jesper" />
+      <option name="TEST_OBJECT" value="directory" />
+      <dir value="$PROJECT_DIR$/src/test/java/com/jesper/util" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="jesper" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.jesper.Application" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.UserControllerIntegrationTest" />
+        <item itemvalue="JUnit.OrderIntegrationTest" />
+        <item itemvalue="JUnit.ItemIntegrationTest" />
+        <item itemvalue="JUnit.DashboardIntegrationTest" />
+        <item itemvalue="JUnit.jesper中的util" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9f38398b9061-39b83d9b5494-intellij.indexing.shared.core-IU-241.15989.150" />
+        <option value="bundled-js-predefined-1d06a55b98c1-91d5c284f522-JavaScript-IU-241.15989.150" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="ce18659b-9f60-46a0-9926-272535b3d49c" name="更改" comment="" />
+      <created>1750154073492</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1750154073492</updated>
+      <workItem from="1750154076737" duration="1263000" />
+      <workItem from="1750156956060" duration="42000" />
+      <workItem from="1750157067061" duration="5170000" />
+      <workItem from="1750170607561" duration="2058000" />
+      <workItem from="1750218746112" duration="1856000" />
+      <workItem from="1750223185182" duration="4138000" />
+      <workItem from="1750228309255" duration="14537000" />
+      <workItem from="1750244895247" duration="118000" />
+      <workItem from="1750246551473" duration="2572000" />
+      <workItem from="1750253375391" duration="1331000" />
+      <workItem from="1750305605524" duration="1707000" />
+      <workItem from="1750310821191" duration="7103000" />
+      <workItem from="1750320868652" duration="15654000" />
+      <workItem from="1750347937308" duration="2402000" />
+      <workItem from="1750414482461" duration="2271000" />
+      <workItem from="1750427807961" duration="13002000" />
+      <workItem from="1750505060142" duration="186000" />
+      <workItem from="1750505282173" duration="597000" />
+      <workItem from="1750523826821" duration="4604000" />
+      <workItem from="1750565692296" duration="312000" />
+      <workItem from="1750571597570" duration="193000" />
+      <workItem from="1750581224718" duration="1381000" />
+      <workItem from="1750608677837" duration="1526000" />
+      <workItem from="1750734420505" duration="1536000" />
+      <workItem from="1750813393761" duration="181000" />
+      <workItem from="1750903508122" duration="14000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
